@@ -1,10 +1,10 @@
 <template>
-  <div class="home"></div>
+  <v-container>
+    <v-row>
+      <v-col cols="12">
+        <h1>Home</h1>
+      </v-col>
+      <!-- Add a list of cards that present information available courses -->
+    </v-row>
+  </v-container>
 </template>
-
-<script>
-export default {
-  name: "Home",
-  components: {},
-};
-</script>
